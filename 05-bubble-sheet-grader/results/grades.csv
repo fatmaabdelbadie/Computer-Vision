@@ -1,0 +1,17 @@
+file,student_id,score,out_of,percent,flags
+sheet_01.jpg,237813,19,30,63.3,Q16:multiple
+sheet_02.jpg,231514,23,30,76.7,Q21:multiple
+sheet_03.jpg,234017,28,30,93.3,Q27:multiple
+sheet_04.jpg,234950,16,30,53.3,
+sheet_05.jpg,238230,25,30,83.3,
+sheet_06.jpg,231955,24,30,80.0,
+sheet_07.jpg,232919,20,30,66.7,Q10:multiple; Q23:multiple
+sheet_08.jpg,231034,15,30,50.0,Q22:multiple
+sheet_09.jpg,233059,17,30,56.7,Q26:multiple
+sheet_10.jpg,233871,15,30,50.0,Q8:multiple; Q16:multiple; Q29:multiple
+sheet_11.jpg,232156,26,30,86.7,
+sheet_12.jpg,236881,24,30,80.0,Q21:multiple
+sheet_13.jpg,230643,12,30,40.0,Q19:multiple; Q23:multiple; Q29:multiple
+sheet_14.jpg,231953,19,30,63.3,Q11:multiple; Q21:multiple
+sheet_15.jpg,232769,14,30,46.7,Q6:multiple; Q29:multiple
+sheet_16.jpg,238777,25,30,83.3,Q14:multiple; Q15:multiple; Q29:multiple
