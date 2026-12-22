@@ -10,3 +10,4 @@ datasets/
 data/
 *.hdr
 **/samples/true_radiance.npy
+models/

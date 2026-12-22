@@ -1,0 +1,12 @@
+model                                      acc  macroF1  dot-family errors
+HOG + kNN (k=5)                         86.31%    0.863              44.8%
+MobileNetV2 frozen + softmax head       90.95%    0.910              34.9%
+MobileNetV2 frozen + MLP head           90.33%    0.903              36.9%
+MobileNetV2 + HOG fused, MLP head       91.19%    0.912              37.8%
+delta CNN-best vs classical baseline: +4.88 points
+top confusions: ط→ظ (29), ع→خ (13), ت→ث (10), ق→ف (10), ث→ت (10), ف→ق (10)
+word reader on 500 words built from unseen test-set handwriting (75-word lexicon):
+  segmentation correct         99.20%
+  character accuracy in words  89.26%
+  word accuracy, letters only  60.89%
+  word accuracy, + lexicon     99.60%

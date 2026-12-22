@@ -1,0 +1,18 @@
+model                                    acc  per-class recall
+Colour + LBP texture, kNN (k=5)       63.72%  healthy=0.70 spots_bl=0.56 yellowin=0.67 mildew_m=0.63 mite_dam=0.62
+MobileNetV2 frozen + softmax head     84.29%  healthy=0.86 spots_bl=0.76 yellowin=0.89 mildew_m=0.87 mite_dam=0.84
+MobileNetV2 frozen + MLP head         85.40%  healthy=0.89 spots_bl=0.80 yellowin=0.91 mildew_m=0.89 mite_dam=0.78
+accuracy delta CNN vs classical: +20.58 points
+unseen-crop test (potato removed from training, 114 potato leaves): 59.6%
+field-augmented head: 82.74% on whole leaves, 77.43% on sunlit leaf fragments (lab-only head: 49.78%)
+campus scan (10 photos): share of scanned leaf area per class
+  campus_01: uncertain 48%, mildew_mold 23% | yellow pixels 24% | lab-only model: healthy 38%, mildew 51%
+  campus_02: healthy 54%, mildew_mold 27% | yellow pixels 13% | lab-only model: healthy 55%, mildew 32%
+  campus_03: mildew_mold 59%, healthy 21% | yellow pixels 12% | lab-only model: healthy 8%, mildew 80%
+  campus_04: mildew_mold 51%, uncertain 29% | yellow pixels 73% | lab-only model: healthy 25%, mildew 63%
+  campus_05: mildew_mold 84%, uncertain 10% | yellow pixels 72% | lab-only model: healthy 4%, mildew 92%
+  campus_06: mildew_mold 47%, uncertain 34% | yellow pixels 63% | lab-only model: healthy 38%, mildew 45%
+  campus_07: mildew_mold 85%, uncertain 7% | yellow pixels 23% | lab-only model: healthy 7%, mildew 67%
+  campus_08: mildew_mold 52%, uncertain 34% | yellow pixels 29% | lab-only model: healthy 4%, mildew 81%
+  campus_09: mildew_mold 49%, uncertain 42% | yellow pixels 75% | lab-only model: healthy 7%, mildew 0%
+  campus_10: mildew_mold 45%, uncertain 32% | yellow pixels 35% | lab-only model: healthy 41%, mildew 31%

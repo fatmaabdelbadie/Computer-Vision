@@ -9,6 +9,9 @@
 | 2 | 05 | [HDR Fusion with Ghost Removal](05-hdr-fusion) | 12.4 stops, 0.034-stop error |
 | 2 | 06 | [ISP Playground](06-isp-playground) | WB error 17.8° → 0.44° |
 | 2 | 07 | [AR Museum & Campus Guide](07-ar-campus-guide) | 2.3 cm / 1.7° pose error |
+| 3 | 08 | [Leaf Disease Classifier + Campus Health Map](08-leaf-health) | 84.3 % (classical 63.7 %), campus scan |
+| 3 | 09 | [Arabic Handwritten Character & Word Reader](09-arabic-handwriting) | 91.2 % letters, 99.6 % words |
+| 3 | 10 | [Chest X-ray Pneumonia Screening](10-chest-xray-screening) | AUC 0.977, 97.9 % sensitivity |
 
 ## Run
 ```bash

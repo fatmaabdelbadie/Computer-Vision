@@ -1,0 +1,11 @@
+model                                     AUC    acc   sens   spec   prec
+Classical: HOG + intensity, linear      0.960  0.899  0.969  0.782  0.881
+MobileNetV2 frozen + mlp head           0.977  0.893  0.987  0.735  0.861
+  + screening threshold 0.73            0.977  0.912  0.979  0.799  0.890
+AUC delta CNN vs classical: +0.017
+screening mode: 8 of 390 pneumonia cases missed, 47 of 234 normals sent for review
+phone-capture stress test (photo of a monitor: perspective, glare, moire, blur, JPEG):
+  strength  AUC original head  AUC + phone augmentation
+       0.0              0.977                     0.973
+       0.5              0.929                     0.968
+       1.0              0.803                     0.946
